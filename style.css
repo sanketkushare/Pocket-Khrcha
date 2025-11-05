@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-item a {
+    color: aliceblue;
+}
+
+.row a {
+    text-decoration: none;
+    color: rgb(68, 95, 215);
+}
+
+.container-fluid {
+    height: 100vh;
+
+    background-image: url(./money.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.row h1 {
+    color: #2a2828;
+}
+
+.box1 {
+    text-align: center;
+    margin-top: 30px;
+
+}
+
+.box1 button a {
+    text-decoration: none;
+    cursor: pointer;
+    color: aliceblue;
+}
+
+.box1 button {
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    width: 100px;
+    background-color: rgb(85, 85, 217);
+}
